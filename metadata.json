@@ -1,0 +1,6 @@
+{
+  "name": "Lissabon - Viagens de Luxo para Lisboa",
+  "description": "Landing page de alta conversão e luxo para agência especializada em pacotes exclusivos para Lisboa, Portugal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
